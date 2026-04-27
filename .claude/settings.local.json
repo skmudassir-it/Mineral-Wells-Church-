@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --yes --name mineral-wells-church)",
+      "Bash(mkdir \"c:\\\\shaik\\\\church\\\\mwc-temp\")",
+      "Read(//c/shaik/church/**)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -X POST https://fal.run/fal-ai/bytedance/seedream/v4.5/text-to-image -H 'Authorization: Key 4f10f3c6-e585-49fb-b2e6-789444ab0f58:f54253774ebe881d7cf427766ccd6926' -H 'Content-Type: application/json' -d '{ *)"
+    ]
+  }
+}
